@@ -6,10 +6,13 @@ import Menu from '../components/Menu'
 import WhoAreWe from '../components/WhoAreWe'
 import Team from '../components/Team'
 import Reservation from '../components/Reservation'
+import Footer from '../components/Footer'
+import { Toaster } from 'react-hot-toast'
 
 const Home = () => {
   return (
     <>
+    <Toaster/>
     <HeroSection />
     <About />
     <Qualities />
@@ -17,6 +20,7 @@ const Home = () => {
     <WhoAreWe/>
     <Team />
     <Reservation/>
+    <Footer/>
     </>
   )
 }

@@ -35,7 +35,7 @@ const handleReservation = async(e)=>{
         setDate("");
         navigate('/success');
     } catch (error) {
-        toast.error(error);
+         toast.error(error.response?.data?.message || error.message || "Something went wrong");
     }
 }
 
